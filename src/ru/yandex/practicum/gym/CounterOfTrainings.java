@@ -1,8 +1,8 @@
 package ru.yandex.practicum.gym;
 
 public class CounterOfTrainings implements Comparable<CounterOfTrainings> {
-    Coach coach;
-    int count;
+    private Coach coach;
+    private int count;
 
     public CounterOfTrainings(Coach coach, int count) {
         this.coach = coach;
